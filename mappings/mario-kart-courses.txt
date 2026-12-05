@@ -1,5 +1,5 @@
-# Mario Kart – Streckennamen auf Vestaboard-taugliche Länge gekürzt
-# Format: Schlüssel = Wert (eine Zuordnung pro Zeile)
+# Mario Kart – Foreign Course-Names cut down to a usable length for e.g. a VestaBoard
+# Form: Key = Value (one per line)
 
 Regenbogen-Boulevard (Nintendo Switch) = Regenbogen-Blvd. NSW
 Regenbogen-Boulevard (Nintendo64) = Regenbogen-Blvd. N64
