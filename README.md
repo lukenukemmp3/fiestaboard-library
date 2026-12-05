@@ -7,7 +7,7 @@ Lists and mappings for the FiestaBoard plugin [Library Manager](https://github.c
 Copy the raw link of a file and paste it as its own line into the entries of a list or mapping in Library Manager:
 
 ```
-https://raw.githubusercontent.com/lukenukemmp3/fiestaboard-library/main/mappings/fussball-vereine.txt
+https://raw.githubusercontent.com/lukenukemmp3/fiestaboard-library/main/mappings/soccer-clubs.txt
 ```
 
 Library Manager loads the file after saving and keeps it up to date. Local lines win over linked ones, so single values can be overridden locally.
