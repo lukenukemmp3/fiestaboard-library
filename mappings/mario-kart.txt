@@ -1,0 +1,13 @@
+# Mario Kart – Streckennamen auf Vestaboard-taugliche Länge gekürzt
+# Format: Schlüssel = Wert (eine Zuordnung pro Zeile)
+
+Regenbogen-Boulevard (Nintendo Switch) = Regenbogen-Blvd. NSW
+Regenbogen-Boulevard (Nintendo64) = Regenbogen-Blvd. N64
+Regenbogen-Boulevard (Super Nintendo Entertainment System) = Regenbogen-Blvd. SNES
+Regenbogen-Boulevard (Nintendo 3DS) = Regenbogen-Blvd. 3DS
+Regenbogen-Boulevard (Nintendo Wii) = Regenbogen-Blvd. Wii
+Marios Piste (GameBoy Advance) = Marios Piste (GBA)
+Marios Piste 3 (Super Nintendo Entertainment System) = Marios Piste 3 (SNES)
+Marios Piste (Nintendo DS) = Marios Piste (DS)
+Los-Angeles-Strandpartie = LA-Strandpartie
+Sonnenuntergangs-Wüste = Sonnenuntergangswueste

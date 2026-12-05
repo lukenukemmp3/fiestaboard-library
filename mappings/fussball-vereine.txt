@@ -1,0 +1,28 @@
+# Fussball-Vereine – Vereinsnamen auf Vestaboard-taugliche Länge gekürzt
+# Format: Schlüssel = Wert (eine Zuordnung pro Zeile)
+# Schlüssel = Name ohne Zusatz "Frauen"
+
+# Herren / allgemein
+Borussia Dortmund = BV. Borussia 09
+Bor. Mönchengladbach = Moenchengladbach
+SG Eintracht Frankfurt = Eintr. Frankfurt
+Hamburg-Eimsbütteler-Ballspiel-Club = HEBC Hamburg
+SpVgg Greuther Fürth = Greuther Fuerth
+Eintracht Braunschweig = Eintr. Braunschweig
+
+# Frauen
+Herforder SV Borussia Friedenstal = Herforder SV
+Borussia Mönchengladbach II = Moenchengladbach II
+Borussia Mönchengladbach = Moenchengladbach
+VfR Schwarz-Weiß Warbeyen = VfR SW Warbeyen
+DSC Arminia Bielefeld II = Arm. Bielefeld II
+DSC Arminia Bielefeld = Arminia Bielefeld
+DJK Arminia Ibbenbüren = DJK Ibbenbueren
+Bayer 04 Leverkusen U23 = Leverkusen U23
+Bayer 04 Leverkusen II = Bayer Leverkusen II
+SuS Concordia Flaesheim = SuS Flaesheim
+DJK Wacker Mecklenbeck = Wacker Mecklenbeck
+SV Fortuna Freudenberg = Fort. Freudenberg
+SV Germania Hauenhorst = Germ. Hauenhorst
+Vorwärts Spoho Köln = Vorw. Spoho Koeln
+1. FFC Recklinghausen = FFC Recklinghausen
