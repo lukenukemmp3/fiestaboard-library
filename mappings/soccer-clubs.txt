@@ -23,3 +23,4 @@ SV Germania Hauenhorst = Germ. Hauenhorst
 Vorwärts Spoho Köln = Vorw. Spoho Koeln
 1. FFC Recklinghausen = FFC Recklinghausen
 FC Internazionale = Inter Mailand
+RB Leipzig = Leipzig
